@@ -1,0 +1,11 @@
+# Dados e saídas com informações por pessoa ou por casal: nunca publicar
+dados/
+resultados/
+*.rds
+*.RData
+*.xlsx
+*.csv
+.RData
+.Rhistory
+.Rproj.user/
+Rplots.pdf
