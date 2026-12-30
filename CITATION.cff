@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se usar estes scripts, cite a autoria conforme abaixo."
+type: software
+title: "Análise de sequências dos usos do tempo: scripts em R"
+authors:
+  - family-names: Almeida
+    given-names: Valquiria
+    affiliation: "Cedeplar, Universidade Federal de Minas Gerais"
+date-released: 2026-12-30
+license: CC-BY-4.0
+url: "https://github.com/valquirialmeida93/analise-sequencias-usos-do-tempo"
+keywords:
+  - uso do tempo
+  - análise de sequências
+  - TraMineR
+  - R
